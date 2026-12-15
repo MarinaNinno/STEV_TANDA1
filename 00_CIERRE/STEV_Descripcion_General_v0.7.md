@@ -52,7 +52,7 @@ Capa latente: comprende fenómenos no directamente manifiestos, examinados desde
 
 Capa de impacto: comprende los efectos o consecuencias asociados a la producción, tanto en quien la recibe como en las decisiones que toma a partir de ella. No se limita a la utilidad técnica: incluye efectos prácticos y éticos en tanto afectan a quien recibe la producción.
 
-Hipótesis inicial de trabajo: la capa latente corresponde a la dimensión causal de los fenómenos manifiestos, hasta que se demuestre lo contrario. Esta hipótesis no presupone una correspondencia biunívoca entre ambas capas ni implica que toda manifestación tenga necesariamente un correlato latente identificable.
+**Hipótesis inicial de investigación:** la capa latente corresponde a la dimensión causal de los fenómenos manifiestos. Esta hipótesis constituye el punto de partida teórico del marco tricapa. Su condición es hipotética y permanece abierta a contrastación, reformulación o refutación. Sus alcances, límites y relaciones serán examinados progresivamente durante el desarrollo de la investigación. Su carácter no demostrado en la actualidad no implica su abandono ni su sustitución por una formulación conceptualmente diferente.
 
 Las tres capas no constituyen, necesariamente, niveles jerárquicos de un mismo fenómeno ni mantienen una correspondencia biunívoca implícita. La identificación de un fenómeno en una capa no prueba que exista otro fenómeno equivalente en las restantes.
 
