@@ -50,9 +50,9 @@ Esta distinción permite preservar la autonomía conceptual del marco tricapa y 
 
 **Criterios de asignación:**
 
-- **Estrato latente:** fenómenos no directamente manifiestos. Entorno lógico-formal y arquitectónico. 
-- **Estrato manifiesto:** fenómenos identificables en la producción observable. Plano semántico.
-- **Estrato de impacto:** efectos o consecuencias asociados a la producción. Planos: individual, que incluye a quien la recibe y las decisiones que toma a partir de ella, y contextual, referido a los efectos que se producen en el entorno. No se limita a la utilidad técnica: incluye consecuencias prácticas y éticas en ambos planos.
+- **L1 Estrato latente:** fenómenos no directamente manifiestos. Entorno lógico-formal y arquitectónico. 
+- **L2 Estrato manifiesto:** fenómenos identificables en la producción observable. Plano semántico.
+- **L3 Estrato de impacto:** efectos o consecuencias asociados a la producción. Planos: individual, que incluye a quien la recibe y las decisiones que toma a partir de ella, y contextual, referido a los efectos que se producen en el entorno. No se limita a la utilidad técnica: incluye consecuencias prácticas y éticas en ambos planos.
 
 **Hipótesis inicial de trabajo:** se asume provisionalmente que la capa latente corresponde a la dimensión causal de los fenómenos manifiestos, hasta que se demuestre lo contrario.
 
